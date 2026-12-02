@@ -1,16 +1,16 @@
 # breccia-design-agent
 
-BOZZA, in attesa del parere di Breccia. Progetto non ufficiale: non e' affiliato a Breccia ne' approvato da Breccia.
+BOZZA, in attesa del parere di Breccia. Se sei Breccia e vuoi modifiche o la rimozione, apri una issue. Progetto non ufficiale: non e' affiliato a Breccia ne' approvato da Breccia.
 
 Agente per Claude Code che rivede e progetta interfacce con il metodo raccontato da Breccia nel canale YouTube [@brecciadesign](https://www.youtube.com/@brecciadesign). Idee e citazioni sono di chi le ha dette nei video; le parti segnate "(traduzione)" sono nostre.
 
 - `agent/breccia-design.md`: l'agente
-- `MANUALE.md`: i principi (contiene ancora citazioni dirette: da riscrivere prima di rendere pubblico il repo)
+- `MANUALE.md`: i principi, con citazioni brevi attribuite al video da cui vengono
 - `tools/`: script per ricostruire trascrizioni e fotogrammi in locale
 
 ## Installazione
 
-Servono [Claude Code](https://claude.com/claude-code) e git (il repo e' privato: occorre l'accesso su GitHub).
+Servono [Claude Code](https://claude.com/claude-code) e git.
 
 ```bash
 git clone https://github.com/jonni2712/breccia-design-agent.git ~/.claude/breccia-design-agent
