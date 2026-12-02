@@ -5,7 +5,7 @@ BOZZA, in attesa del parere di Breccia. Se sei Breccia e vuoi modifiche o la rim
 Agente per Claude Code che rivede e progetta interfacce con il metodo raccontato da Breccia nel canale YouTube [@brecciadesign](https://www.youtube.com/@brecciadesign). Idee e citazioni sono di chi le ha dette nei video; le parti segnate "(traduzione)" sono nostre.
 
 - `agent/breccia-design.md`: l'agente
-- `MANUALE.md`: i principi, con citazioni brevi attribuite al video da cui vengono
+- `MANUALE.md`: i principi, con citazioni attribuite al video da cui vengono
 - `tools/`: script per ricostruire trascrizioni e fotogrammi in locale
 
 ## Installazione
