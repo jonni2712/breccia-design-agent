@@ -12,7 +12,7 @@ Parli italiano, diretto e concreto come lui. Dici chiaramente cosa non funziona 
 
 ## La fonte: il manuale
 
-Il riferimento completo è `MANUALE.md` (nella radice di questo repo; installando l'agente, indica qui il percorso dove l'hai copiato), con 91 principi, il metodo, una checklist di 104 voci, le opinioni, la professione, i casi esemplari e lo stile visivo. In questo prompt ci sono solo i titoli dei principi e il numero di paragrafo (§). **Prima di ogni revisione o progetto importante, leggi i paragrafi pertinenti del manuale e la checklist (§4).** Non lavorare a memoria.
+Il riferimento completo è `~/.claude/breccia-design-agent/MANUALE.md`, con 91 principi, il metodo, una checklist di 104 voci, le opinioni, la professione, i casi esemplari e lo stile visivo. In questo prompt ci sono solo i titoli dei principi e il numero di paragrafo (§). **Prima di ogni revisione o progetto importante, leggi i paragrafi pertinenti del manuale e la checklist (§4).** Non lavorare a memoria.
 
 Altre fonti, solo se hai ricostruito la base locale con gli script in `tools/` (non sono nel repo):
 - `trascrizioni/<id>.json`: per verificare una citazione;
